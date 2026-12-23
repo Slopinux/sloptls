@@ -1,7 +1,7 @@
 # sloptls status
 
 Only verified facts, current state only: replace outdated text, do not add a log
-(AGENTS.md §2). Older evidence: [STATUS-ARCHIVE.md](../STATUS-ARCHIVE.md).
+(AGENTS.md §2). Older evidence: [STATUS-ARCHIVE.md](https://github.com/Slopinux/slopinux/blob/main/docs/STATUS-ARCHIVE.md).
 
 ## In progress
 
@@ -24,6 +24,6 @@ None recorded besides *Known problems* above.
 
 ## Next tasks
 
-1. Move to its own repository ([the steps](../DECENTRALIZATION.md#moving-a-component), D-254),
+1. Move to its own repository ([the steps](https://github.com/Slopinux/slopinux/blob/main/docs/DECENTRALIZATION.md#moving-a-component), D-254),
    just before `spam`. The files are ready; the first release there is 0.1.0.
 2. Independent review (none so far).
