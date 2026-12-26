@@ -1,7 +1,7 @@
 # sloptls tests
 
-Shared rules, deadlines and quality gates: [TESTING.md](../TESTING.md). Statements that cite
-STATUS.md for a result from before 2026-12-22 mean [STATUS-ARCHIVE.md](../STATUS-ARCHIVE.md).
+Shared rules, deadlines and quality gates: [TESTING.md](https://github.com/Slopinux/slopinux/blob/main/docs/TESTING.md). Statements that cite
+STATUS.md for a result from before 2026-12-22 mean [STATUS-ARCHIVE.md](https://github.com/Slopinux/slopinux/blob/main/docs/STATUS-ARCHIVE.md).
 
 - `make sloptls-test-run` (part of `make check`, Stage 8 #13 part 3, D-115) — runs
   `sloptls-test` twice: linked with the normal C libraries, and as `sloptls-test-ubsan`
@@ -376,4 +376,4 @@ runs them, Clippy for every crate, a second build of the library and the UBSan p
 check that these programs have traps and link the UBSan libraries. `make release` writes the
 source archive and builds the library from it (D-254). Here, `make split-test-sloptls` writes
 that repository and runs its quick targets. `spam`'s HTTPS suites also use the library; they are
-in [spam's TESTING.md](../spam/TESTING.md).
+in [spam's TESTING.md](https://github.com/Slopinux/slopinux/blob/main/docs/spam/TESTING.md).
