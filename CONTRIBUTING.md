@@ -22,7 +22,8 @@ CI is `component.yml` of `Slopinux/slopinux`, pinned to a commit. It runs the th
 in the container that built the SDK. Another compiler can give a working program with
 different bytes.
 
-To use another SDK, change the SHA-256 and the URL in `sdk.lock` and run `make clean`. Another
+To use another SDK, change the SHA-256 and the URL in `sdk.lock` and run `make clean`. The file is
+one line with these two and spaces or tabs between them; make refuses anything else. Another
 `NAME.lock` pins the source of the library `NAME` in the same way, and make unpacks it to
 `NAME/`: change the lock and delete that directory. make refuses a directory that
 was edited. A `NAME.header` pins one file, the header `NAME/include/NAME.h` that the program `NAME`
@@ -48,7 +49,8 @@ Afterwards delete `sloplibc.lock`, `sloplibc/` and `build/`.
 3. CI holds no signing key. An owner checks the files, signs them on their own computer and
    publishes them, as
    [LIVE-REPO.md](https://github.com/Slopinux/slopinux/blob/main/docs/spam/LIVE-REPO.md#publishing)
-   describes. To build from the recipe, clients need the `slopcc` package on the same channel.
+   describes. If the release has a recipe, look at `build` in `recipe/package.toml.in` first: what it
+   asks for, in that version, must be in the channel already. Otherwise nobody can build it.
 
 If the release has a file `TEST-ONLY`, its program is only for tests: nobody signs or publishes it
 for an official channel.
