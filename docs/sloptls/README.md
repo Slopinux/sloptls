@@ -6,14 +6,14 @@ Rust crate (only `core` and `alloc`, no crates), built by `make` without Cargo l
 rest of Slopinux's crypto it has had **no independent review and is not secure or
 production-ready** (AGENTS.md §8a).
 
-| Part | Content | State |
+| Part | Content | Where |
 |---|---|---|
-| 1 (D-094) | slopcrypto: SHA-384, HKDF, ChaCha20-Poly1305, AES-128-GCM, X25519 | merged |
-| 2 (D-110) | slopcrypto: P-256 ECDH, ECDSA P-256/P-384, RSA PKCS#1 v1.5/PSS verification | PR #114 |
-| 3 (D-115, this document) | sloptls: DER, X.509 parsing, chain validation, host names, trust anchors | PR #123 |
-| 4 (D-117, §10 below) | sloptls: TLS 1.3 record layer, key schedule and handshake (RFC 8448 traces) | this branch |
-| 5 (D-119) | `https://` in SPAM's download library (`spam/src/transport.rs`, `http.rs`) | branch `stage8-13e-https-download` |
-| 6 (D-120) | `https://` repositories in the `spam repo` commands with `--ca FILE` | branch `stage8-13f-https-repos` |
+| 1 (D-094) | slopcrypto: SHA-384, HKDF, ChaCha20-Poly1305, AES-128-GCM, X25519 | slopcrypto, in Slopinux/slopinux |
+| 2 (D-110) | slopcrypto: P-256 ECDH, ECDSA P-256/P-384, RSA PKCS#1 v1.5/PSS verification | slopcrypto, in Slopinux/slopinux |
+| 3 (D-115, this document) | sloptls: DER, X.509 parsing, chain validation, host names, trust anchors | here |
+| 4 (D-117, §10 below) | sloptls: TLS 1.3 record layer, key schedule and handshake (RFC 8448 traces) | here |
+| 5 (D-119) | `https://` in SPAM's download library (`spam/src/transport.rs`, `http.rs`) | [spam](https://github.com/Slopinux/spam) |
+| 6 (D-120) | `https://` repositories in the `spam repo` commands with `--ca FILE` | [spam](https://github.com/Slopinux/spam) |
 
 Decisions: D-094 (scope), D-110 (key and signature policy), D-115 (part 3, including
 the owners' answers of 2026-12-07: the eight answers given with the task, and their

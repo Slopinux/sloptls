@@ -367,13 +367,13 @@ STATUS.md for a result from before 2026-12-22 mean [STATUS-ARCHIVE.md](https://g
   with part 6 (the `spam repo` commands, D-120; Stage 8 criteria 7 and 11); part 5
   (D-119) is the download library and runs on the host like PR #111's.
 - `tests/sloptls/boot.sl`, in a booted Slopinux in QEMU (D-240): `sloptls-test` passes there
-  too. `make run-tests` runs it in sloptls's own repository, and here `make run-test-sdk` does.
+  too. `make run-tests` runs it, and in Slopinux/slopinux `make run-test-sdk` does.
 
-## In sloptls's own repository
+## What runs here
 
-All suites above move with the library, and none stays in `Slopinux/slopinux`. `make check`
+All suites above are here, and none is only in `Slopinux/slopinux`. `make check`
 runs them, Clippy for every crate, a second build of the library and the UBSan programs, and the
 check that these programs have traps and link the UBSan libraries. `make release` writes the
-source archive and builds the library from it (D-254). Here, `make split-test-sloptls` writes
-that repository and runs its quick targets. `spam`'s HTTPS suites also use the library; they are
+source archive and builds the library from it (D-254). In Slopinux/slopinux
+`make split-test-sloptls` writes this repository from the copy there and runs its quick targets. `spam`'s HTTPS suites also use the library; they are
 in [spam's TESTING.md](https://github.com/Slopinux/slopinux/blob/main/docs/spam/TESTING.md).
